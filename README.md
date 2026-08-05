@@ -26,7 +26,7 @@ Hi there! 👋 I'm **Rahul**.
 🎯 **Current Focus**
 - Mastering Data Structures & Algorithms
 - Building scalable Full-Stack applications
-- Learning Cloud & DevOps fundamentals
+- Learning System architecture
 - Preparing for Software Engineering roles
 
 🌱 I'm always eager to learn new technologies, contribute to open-source, and collaborate on meaningful projects.
